@@ -1,0 +1,458 @@
+{
+    "users": {
+        "dhoom": {
+            "hashed_password": "$2b$12$cSGzfV0zQErA4oS01B.mbuUyNWlJ/nAMI5xT3sj.8aY9aYjToNQ9S",
+            "cattle_history": [
+                {
+                    "model_type": "breed",
+                    "prediction": "undefined",
+                    "confidence": "100%",
+                    "timestamp": "2026-03-30T01:09:28.385164"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Murrah",
+                    "confidence": "99.10%",
+                    "timestamp": "2026-03-30T01:29:24.813266"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "77.45%",
+                    "timestamp": "2026-03-30T01:29:32.861910"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Murrah",
+                    "confidence": "99.10%",
+                    "timestamp": "2026-03-30T01:33:39.264788"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Jaffrabadi",
+                    "confidence": "97.33%",
+                    "timestamp": "2026-03-30T01:34:54.636686"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "99.87%",
+                    "timestamp": "2026-03-30T01:35:09.366943"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Jaffrabadi",
+                    "confidence": "97.33%",
+                    "timestamp": "2026-03-30T01:38:23.767101"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Jaffrabadi",
+                    "confidence": "97.33%",
+                    "timestamp": "2026-03-30T11:38:51.328973"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "99.87%",
+                    "timestamp": "2026-03-30T11:39:06.382607"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "lumpy skin_multiple",
+                    "confidence": "56.47%",
+                    "timestamp": "2026-03-30T11:40:18.079449"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "49.08%",
+                    "timestamp": "2026-03-30T11:40:32.445958"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "54.78%",
+                    "timestamp": "2026-03-30T11:41:43.925703"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "lumpy skin_multiple",
+                    "confidence": "98.26%",
+                    "timestamp": "2026-03-30T11:41:54.209451"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "91.46%",
+                    "timestamp": "2026-03-30T11:42:45.833903"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "lumpy skin_multiple",
+                    "confidence": "93.53%",
+                    "timestamp": "2026-03-30T11:42:53.143224"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "56.44%",
+                    "timestamp": "2026-03-30T11:58:06.549476"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "65.89%",
+                    "timestamp": "2026-03-30T11:58:11.375142"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Holstein_Friesian",
+                    "confidence": "96.37%",
+                    "timestamp": "2026-03-30T11:58:34.122490"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Mouth Disease Infected",
+                    "confidence": "60.38%",
+                    "timestamp": "2026-03-30T11:58:37.390443"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow_multiple",
+                    "confidence": "98.94%",
+                    "timestamp": "2026-03-30T11:59:45.548656"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Infected_Foot_Image",
+                    "confidence": "98.11%",
+                    "timestamp": "2026-03-30T12:02:25.738063"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Mouth Disease Infected",
+                    "confidence": "60.38%",
+                    "timestamp": "2026-03-30T12:02:54.332561"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow_multiple",
+                    "confidence": "99.73%",
+                    "timestamp": "2026-03-30T12:03:12.446036"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Holstein_Friesian",
+                    "confidence": "96.28%",
+                    "timestamp": "2026-03-30T12:03:41.954005"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Holstein_Friesian",
+                    "confidence": "97.99%",
+                    "timestamp": "2026-03-30T12:04:13.853711"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Mouth Disease Infected",
+                    "confidence": "95.21%",
+                    "timestamp": "2026-03-30T12:04:18.314275"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "lumpy skin_multiple",
+                    "confidence": "99.48%",
+                    "timestamp": "2026-03-30T12:08:59.039019"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "31.95%",
+                    "timestamp": "2026-03-30T12:09:08.701750"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "lumpy skin_multiple",
+                    "confidence": "99.48%",
+                    "timestamp": "2026-03-30T12:09:42.264932"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "31.95%",
+                    "timestamp": "2026-03-30T12:09:59.655830"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Holstein_Friesian",
+                    "confidence": "96.28%",
+                    "timestamp": "2026-03-30T12:10:25.091593"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow_multiple",
+                    "confidence": "99.73%",
+                    "timestamp": "2026-03-30T12:10:28.157521"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "lumpy skin_multiple",
+                    "confidence": "99.93%",
+                    "timestamp": "2026-03-30T12:11:50.038939"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Holstein_Friesian",
+                    "confidence": "92.81%",
+                    "timestamp": "2026-03-30T12:11:58.482579"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Jersey",
+                    "confidence": "39.63%",
+                    "timestamp": "2026-03-30T12:13:16.103168"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Infected_Foot_Image_multiple",
+                    "confidence": "99.68%",
+                    "timestamp": "2026-03-30T12:13:19.524447"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "74.96%",
+                    "timestamp": "2026-03-30T12:14:01.242977"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "empty",
+                    "confidence": "99.48%",
+                    "timestamp": "2026-03-30T12:14:04.903773"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow",
+                    "confidence": "99.72%",
+                    "timestamp": "2026-03-30T12:15:09.182429"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "80.60%",
+                    "timestamp": "2026-03-30T12:15:12.223524"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Sahiwal",
+                    "confidence": "51.85%",
+                    "timestamp": "2026-03-30T12:15:50.728996"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "99.82%",
+                    "timestamp": "2026-03-30T12:15:53.824112"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "63.24%",
+                    "timestamp": "2026-03-30T12:17:09.045615"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Jaffrabadi",
+                    "confidence": "79.24%",
+                    "timestamp": "2026-03-30T12:17:23.149127"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Infected_Foot_Image_multiple",
+                    "confidence": "99.92%",
+                    "timestamp": "2026-03-30T12:18:23.658951"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "87.64%",
+                    "timestamp": "2026-03-30T12:19:27.399385"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow_multiple",
+                    "confidence": "83.58%",
+                    "timestamp": "2026-03-30T12:19:33.276868"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Infected_Foot_Image_multiple",
+                    "confidence": "99.97%",
+                    "timestamp": "2026-03-30T12:22:33.132411"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "95.49%",
+                    "timestamp": "2026-03-30T12:23:56.283294"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Sahiwal",
+                    "confidence": "24.64%",
+                    "timestamp": "2026-03-30T12:24:02.375441"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Infected_Foot_Image_multiple",
+                    "confidence": "99.99%",
+                    "timestamp": "2026-03-30T12:27:02.782515"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow_multiple",
+                    "confidence": "65.74%",
+                    "timestamp": "2026-03-30T12:28:20.416358"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Jersey",
+                    "confidence": "87.90%",
+                    "timestamp": "2026-03-30T12:28:35.029233"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow_multiple",
+                    "confidence": "65.74%",
+                    "timestamp": "2026-03-30T12:28:38.546022"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "lumpy skin_multiple",
+                    "confidence": "99.83%",
+                    "timestamp": "2026-03-30T12:29:37.014474"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "39.07%",
+                    "timestamp": "2026-03-30T12:29:45.814261"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow_multiple",
+                    "confidence": "99.53%",
+                    "timestamp": "2026-03-30T12:34:14.663970"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Jaffrabadi",
+                    "confidence": "79.24%",
+                    "timestamp": "2026-03-30T12:48:33.819551"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "63.24%",
+                    "timestamp": "2026-03-30T12:48:41.903312"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Infected_Foot_Image",
+                    "confidence": "98.11%",
+                    "timestamp": "2026-03-30T12:49:02.629064"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Sahiwal",
+                    "confidence": "41.67%",
+                    "timestamp": "2026-03-30T12:49:07.963798"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "80.60%",
+                    "timestamp": "2026-03-31T11:34:08.999031"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow",
+                    "confidence": "99.72%",
+                    "timestamp": "2026-03-31T11:34:15.281879"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "80.60%",
+                    "timestamp": "2026-03-31T11:36:11.377990"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow",
+                    "confidence": "99.72%",
+                    "timestamp": "2026-03-31T11:36:22.716376"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Infected_Foot_Image",
+                    "confidence": "98.11%",
+                    "timestamp": "2026-03-31T11:36:46.394179"
+                }
+            ]
+        },
+        "iou": {
+            "hashed_password": "$2b$12$Z5PCoseTU7vajoc4e9yDduPeHYUHK4CHoOwJAmjroTUy6rLID4kq.",
+            "cattle_history": [
+                {
+                    "model_type": "breed",
+                    "prediction": "Jaffrabadi",
+                    "confidence": "79.24%",
+                    "timestamp": "2026-03-30T15:56:41.932297"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Mouth_Image",
+                    "confidence": "63.24%",
+                    "timestamp": "2026-03-30T15:56:44.508233"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "80.60%",
+                    "timestamp": "2026-03-30T15:57:01.002190"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow",
+                    "confidence": "99.72%",
+                    "timestamp": "2026-03-30T15:57:03.334934"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "80.60%",
+                    "timestamp": "2026-03-30T15:58:40.164210"
+                },
+                {
+                    "model_type": "breed",
+                    "prediction": "Gir",
+                    "confidence": "80.60%",
+                    "timestamp": "2026-03-30T16:15:33.952827"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Normal_Healthy_Cow",
+                    "confidence": "99.72%",
+                    "timestamp": "2026-03-30T16:15:43.544405"
+                },
+                {
+                    "model_type": "disease",
+                    "prediction": "Infected_Foot_Image",
+                    "confidence": "98.11%",
+                    "timestamp": "2026-03-30T16:16:01.721621"
+                }
+            ]
+        }
+    }
+}
